@@ -1,0 +1,185 @@
+```txt
+# ── MARK LVIII — Dependências Python ──────────────────────────────────────────
+# O pip ignora automaticamente qualquer linha cujo marcador sys_platform não
+# corresponda ao sistema operacional. Assim, este mesmo arquivo funciona no
+# Windows, macOS e Linux. O comando `python setup.py` instala tudo para você.
+
+# Limites de versão: o limite inferior representa a versão usada no
+# desenvolvimento do aplicativo. O limite superior impede que uma nova versão
+# PRINCIPAL de uma dependência quebre instalações novas inesperadamente.
+# Atualizações menores e correções continuam sendo instaladas normalmente.
+
+# ── Núcleo: interface, áudio e Gemini Live ────────────────────────────────────
+# PyQt6 e numpy também são utilizados pelo avatar holográfico: a cabeça é
+# renderizada por software com QPainter e posicionada com numpy. Portanto,
+# o rosto não exige pacotes adicionais, OpenGL ou GPU.
+PyQt6>=6.6,<7
+sounddevice>=0.4,<1
+numpy>=1.24,<3
+google-genai>=2.8.0,<3
+# Declarado mesmo que google-genai já o instale. O pacote providers/ importa
+# httpx diretamente. Uma dependência importada pelo projeto deve ser declarada
+# explicitamente, em vez de depender da instalação indireta de outro pacote.
+httpx>=0.27,<1
+
+# ── Pesquisa na web e controle do navegador ───────────────────────────────────
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+playwright>=1.40,<2
+
+# ── Vídeo na HUD ──────────────────────────────────────────────────────────────
+# O Qt reproduz arquivos locais e URLs diretas de mídia nativamente.
+# QtMultimedia já acompanha PyQt6, portanto o reprodutor não exige outro pacote.
+# Uma página do YouTube, porém, não é um arquivo de vídeo. O yt-dlp transforma
+# esse conteúdo em um fluxo que o Qt consegue reproduzir.
+# Sem ele, a HUD continua reproduzindo arquivos e URLs diretas, e os links do
+# YouTube são abertos no navegador com uma explicação.
+#
+# Deliberadamente SEM LIMITE SUPERIOR, ao contrário das demais dependências.
+# O YouTube pode alterar seu funcionamento sem aviso, e o yt-dlp recebe
+# atualizações para acompanhar essas mudanças. Um limite superior poderia
+# impedir que uma instalação nova utilizasse uma versão compatível.
+# Mantenha-o atualizado: pip install -U yt-dlp
+yt-dlp
+
+# ── Automação e controle de entrada ───────────────────────────────────────────
+pyautogui
+pyperclip
+
+# ── Visão computacional e mídia ────────────────────────────────────────────────
+pillow>=10,<13
+opencv-python>=4.8,<5
+mss>=9,<11
+
+# ── Sistema, arquivos e documentos ────────────────────────────────────────────
+psutil>=5.9,<8
+send2trash                   # file_controller — exclusão recuperável de arquivos
+python-pptx                  # file_processor — leitura de apresentações
+
+# ── Desenho e visualização de circuitos eletrônicos ───────────────────────────
+# Schemdraw gera diagramas de circuitos eletrônicos por meio de código.
+# Permite que o JARVIS desenhe componentes, conexões e esquemas completos,
+# como placas ESP32, resistores, LEDs, capacitores e sensores.
+#
+# Matplotlib renderiza e exibe os diagramas de circuitos gerados.
+# Juntas, essas bibliotecas permitem ao JARVIS criar esquemas eletrônicos
+# visuais em vez de depender de desenhos feitos manualmente.
+schemdraw
+matplotlib
+
+# ── Painel remoto (controle pelo celular) ──────────────────────────────────────
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27,<1
+cryptography>=42,<50
+python-multipart>=0.0.9,<1
+qrcode[pil]>=7,<9
+
+# ── Dependências extras dos plugins ───────────────────────────────────────────
+# Os plugins podem ser adicionados individualmente à pasta plugins/.
+# Suas dependências são instaladas antecipadamente para que adicionar um
+# arquivo .py permita utilizá-lo na próxima inicialização, sem precisar
+# instalar novos pacotes manualmente.
+#
+# Cada dependência extra é importada dentro de um try/except no ponto de uso.
+# Se um pacote não estiver instalado, somente o plugin correspondente será
+# desativado, sem afetar o restante do aplicativo.
+google-api-python-client     # gmail_control, calendar_control — OAuth
+google-auth-oauthlib         # gmail_control, calendar_control — OAuth
+tinytuya                     # home_assistant — lâmpadas Tuya / Smart Life
+paho-mqtt                    # printer_control — impressoras MQTT
+openpyxl                     # excel_writer — geração de planilhas
+youtube-transcript-api       # youtube_video — obtenção de transcrições
+pygetwindow                  # game_updater, chat_takeover — geometria das janelas
+
+# ── Exclusivo para Windows (ignorado automaticamente no macOS / Linux) ────────
+comtypes;   sys_platform == "win32"
+pycaw;      sys_platform == "win32"
+win10toast; sys_platform == "win32"
+pywin32;    sys_platform == "win32"
+wmi;        sys_platform == "win32"
+# pywinauto controla a árvore de acessibilidade do Windows.
+# É utilizado por três plugins: screen_agent (posicionamento sem chamada
+# ao modelo), ferramentas do WhatsApp e game_updater (instalação pela Steam).
+pywinauto;  sys_platform == "win32"
+
+# ── Documentos, mídia e informações de hardware ───────────────────────────────
+# Esses pacotes também são protegidos por try/except no ponto de utilização.
+# Eles são declarados porque um recurso que simplesmente não funciona sem
+# informar o motivo é pior do que uma instalação um pouco mais longa.
+ddgs>=9,<10                  # web_search — sucessor mantido do duckduckgo-search
+                             # tenta primeiro a biblioteca atual e mantém
+                             # compatibilidade com o nome antigo quando necessário
+pdfplumber                   # file_processor — texto e tabelas de PDFs
+PyPDF2                       # file_processor — leitor alternativo de PDFs
+python-docx                  # file_processor — leitura de arquivos .docx
+pynvml                       # system_monitor + indicador de GPU NVIDIA na HUD
+
+# ── Opcionais: recursos pesados (instale somente se precisar) ─────────────────
+# Estes pacotes foram deixados de fora intencionalmente.
+# Juntos, podem ocupar centenas de megabytes, o que não é interessante para
+# uma instalação nova que talvez nunca utilize esses recursos.
+#
+#   pip install pandas       # file_processor: análise de planilhas e arquivos CSV
+#   pip install pydub        # file_processor: metadados e conversão de áudio
+#                            #   (também exige ffmpeg no PATH para a maioria dos formatos)
+#   pip install mediapipe    # pushup_counter: detecção de repetições pelo ângulo do cotovelo
+
+# ── Opcional: execução com modelos próprios ───────────────────────────────────
+# ⚙ → ENGINE & PROVIDERS permite substituir o Gemini Live por mecanismos
+# próprios de reconhecimento de fala, modelo de linguagem e síntese de voz.
+# Também permite direcionar somente as tarefas em segundo plano a outro provedor.
+#
+# NÃO É NECESSÁRIO INSTALAR NADA PARA A MAIORIA DOS RECURSOS.
+# A comunicação com modelos como Ollama, LM Studio, llama.cpp, vLLM ou APIs
+# hospedadas como Groq, OpenAI, DeepSeek e OpenRouter utiliza httpx,
+# que já está declarado acima.
+#
+# As vozes nativas do sistema também não exigem pacotes Python:
+# SAPI no Windows, `say` no macOS e espeak-ng no Linux.
+#
+# Dois recursos adicionais precisam ser baixados. Ambos podem ser instalados
+# com um clique no painel correspondente:
+#
+#   pip install faster-whisper   # reconhecimento de fala: Whisper na CPU.
+#                                #   Não exige GPU nem ffmpeg.
+#                                #   Recebe diretamente as amostras do microfone.
+#                                #   Suporta aproximadamente 50 idiomas,
+#                                #   detectados por frase.
+#
+#   pip install piper-tts        # síntese de fala: voz neural executada localmente.
+#                                #   Suporta aproximadamente 50 idiomas.
+#                                #   Cada voz ocupa cerca de 60 MB e é baixada
+#                                #   quando necessária.
+#                                #   O assistente seleciona a voz correspondente
+#                                #   ao idioma identificado na conversa.
+#
+# Esses pacotes não são instalados por padrão porque podem ocupar centenas
+# de megabytes. Uma instalação que utiliza somente Gemini não precisa deles.
+# Remover a pasta providers/ desativa todo esse recurso sem alterar
+# o funcionamento anterior do aplicativo.
+
+# ── Opcional: palavra de ativação local ("Hey Jarvis") ────────────────────────
+# Não é instalada por padrão: sua utilização é opcional.
+# Ative e baixe o pequeno modelo com um clique em ⚙ → WAKE WORD no aplicativo.
+# Ou instale manualmente com:
+#
+#   pip install openwakeword
+#
+# As ações de sistema no macOS e Linux (volume, brilho e lembretes) utilizam
+# ferramentas nativas, como pactl, brightnessctl, osascript e systemd.
+# Portanto, não exigem pacotes Python adicionais.
+# Nenhuma dependência exclusiva do Windows é instalada nesses sistemas.
+
+# ── Plugins adicionais ────────────────────────────────────────────────────────
+# Estas dependências oferecem recursos extras aos plugins do JARVIS.
+# São instaladas junto com o restante do projeto para que os módulos possam
+# ser utilizados assim que forem adicionados à pasta plugins/.
+sgp4              # Planet Watch: posições de satélites e da Estação Espacial Internacional
+babel>=2.14,<3    # Planet Watch: nomes de países e idiomas no idioma do usuário (CLDR)
+av>=12            # Video summarizer: leitura do áudio de arquivos de vídeo
+#
+# Não instalado por padrão (aproximadamente 50 MB):
+# rastreamento corporal utilizado pelo contador de flexões.
+#
+#   pip install mediapipe
+```
