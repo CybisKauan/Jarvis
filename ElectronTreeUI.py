@@ -46,15 +46,15 @@ _OS = platform.system()  # "Windows" | "Darwin" | "Linux"
 
 
 class C:
-    BG        = "#fffaf5"
-    PANEL     = "#ffffff"
-    PANEL2    = "#fff3e8"
-    BORDER    = "#f4d2b8"
+    BG        = "#0a0a0a"
+    PANEL     = "#000000"
+    PANEL2    = "#000000"
+    BORDER    = "#070605"
     BORDER_B  = "#e99a62"
     BORDER_A  = "#f0b78f"
     PRI       = "#f07824"
     PRI_DIM   = "#c85b12"
-    PRI_GHO   = "#ffeadb"
+    PRI_GHO   = "#252220"
     ACC       = "#f07824"
     ACC2      = "#e66b16"
     GREEN     = "#f07824"
@@ -65,8 +65,8 @@ class C:
     TEXT_DIM  = "#a65a2b"
     TEXT_MED  = "#995022"
     WHITE     = "#4a2411"
-    DARK      = "#fff6ef"
-    BAR_BG    = "#f8e2d2"
+    DARK      = "#080808"
+    BAR_BG    = "#0a0909"
 
 
 def qcol(h: str, a: int = 255) -> QColor:
@@ -1418,7 +1418,7 @@ class _RootShim:
         pass
 
 
-class JarvisUI:
+class ElectronTreeUI:
     def __init__(self, face_path: str, size=None):
         self._app = QApplication.instance() or QApplication(sys.argv)
         self._app.setStyle("Fusion")
