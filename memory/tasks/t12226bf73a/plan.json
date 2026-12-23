@@ -1,0 +1,63 @@
+{
+ "goal": "Analyze the GitHub profile of CybisKauan and recommend actionable improvements to enhance professionalism and appeal to recruiters and collaborators.",
+ "language": "English",
+ "complete": "A comprehensive review of the CybisKauan GitHub profile (bio, profile README, pinned repositories, commit history, project quality, licenses, documentation) coupled with specific, prioritized recommendations and industry best practices for GitHub profile optimization.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What is the current state of CybisKauan's GitHub profile overview, bio, social links, and profile README?",
+   "queries": [
+    "https://github.com/CybisKauan",
+    "CybisKauan github profile"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What repositories does CybisKauan have, which are pinned/public, and what is the state of their code, READMEs, topics, and licenses?",
+   "queries": [
+    "site:github.com/CybisKauan",
+    "https://api.github.com/users/CybisKauan/repos"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "What is CybisKauan's activity, contribution history, and technical stack focus?",
+   "queries": [
+    "https://github.com/CybisKauan?tab=repositories",
+    "https://github.com/CybisKauan?tab=overview"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 4,
+   "q": "What are the key best practices and high-impact optimizations for tech recruiter-focused GitHub profiles?",
+   "queries": [
+    "github profile best practices for software engineer recruiters",
+    "how to optimize github profile to attract recruiters"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

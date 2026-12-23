@@ -1,0 +1,377 @@
+{
+  "sha": "fd4bf3cadcad78fbf5cc75e2cd75aa3b8a5addaa",
+  "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/fd4bf3cadcad78fbf5cc75e2cd75aa3b8a5addaa",
+  "tree": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3be2a77ca09df306031f14c84128cb97e837fe78",
+      "size": 18995,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/3be2a77ca09df306031f14c84128cb97e837fe78"
+    },
+    {
+      "path": "actions",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aee0d2cba27d745c691e8ab0485d9cd805cd26d5",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/aee0d2cba27d745c691e8ab0485d9cd805cd26d5"
+    },
+    {
+      "path": "actions/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "actions/files",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bd428bc896cf191dbc5cd77c3fc90f7cadd2992a",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/bd428bc896cf191dbc5cd77c3fc90f7cadd2992a"
+    },
+    {
+      "path": "actions/files/file_controller.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77500769463e2b556d94686ba5fedb56eb780974",
+      "size": 14883,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/77500769463e2b556d94686ba5fedb56eb780974"
+    },
+    {
+      "path": "actions/files/file_processor.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70012e0dedddac9ee8fdbfa3541a835d3f172dac",
+      "size": 33997,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/70012e0dedddac9ee8fdbfa3541a835d3f172dac"
+    },
+    {
+      "path": "actions/system",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a2ec3a6be389793b77fc4cc047aa333cdab5a673",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/a2ec3a6be389793b77fc4cc047aa333cdab5a673"
+    },
+    {
+      "path": "actions/system/computer_control.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa395225b8a5ce2ff0269b238ef7a4696f7f2362",
+      "size": 15390,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/fa395225b8a5ce2ff0269b238ef7a4696f7f2362"
+    },
+    {
+      "path": "actions/system/computer_settings.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4240e243a9b7e6c472c35c29f9ed8d096a290601",
+      "size": 24314,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/4240e243a9b7e6c472c35c29f9ed8d096a290601"
+    },
+    {
+      "path": "actions/system/desktop.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "074ef05ec17be8f5f2413190b6cb981893127958",
+      "size": 15569,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/074ef05ec17be8f5f2413190b6cb981893127958"
+    },
+    {
+      "path": "actions/system/open_app.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c30c893db2c575380830ac4f659826e39193f787",
+      "size": 8770,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/c30c893db2c575380830ac4f659826e39193f787"
+    },
+    {
+      "path": "actions/vision",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "09c647acc01e2ba0165c189c046046f4ab51bcda",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/09c647acc01e2ba0165c189c046046f4ab51bcda"
+    },
+    {
+      "path": "actions/vision/screen_processor.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fd823c3c0f1eac5107bcbd292d0297e339977e0",
+      "size": 12430,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/5fd823c3c0f1eac5107bcbd292d0297e339977e0"
+    },
+    {
+      "path": "actions/web",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c637bbc4c595e5f0eacf6865e80c12cb521705d3",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/c637bbc4c595e5f0eacf6865e80c12cb521705d3"
+    },
+    {
+      "path": "actions/web/browser_control.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f424cdfdf7a5842685af14b9098f84492a8ca5c",
+      "size": 18445,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/4f424cdfdf7a5842685af14b9098f84492a8ca5c"
+    },
+    {
+      "path": "config",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9d1dcfdaf1a6857c5f83dc27019c7600e1ffaff8",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/9d1dcfdaf1a6857c5f83dc27019c7600e1ffaff8"
+    },
+    {
+      "path": "config/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "core",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "24e69e6d0fbe65eda9ac1ff0b0619287ef58c78e",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/24e69e6d0fbe65eda9ac1ff0b0619287ef58c78e"
+    },
+    {
+      "path": "core/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "core/prompt.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5b468c314826237471ccee3ffc38160fd74dc1d",
+      "size": 3421,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/f5b468c314826237471ccee3ffc38160fd74dc1d"
+    },
+    {
+      "path": "gui",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9d1dcfdaf1a6857c5f83dc27019c7600e1ffaff8",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/9d1dcfdaf1a6857c5f83dc27019c7600e1ffaff8"
+    },
+    {
+      "path": "gui/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "locales",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9d1dcfdaf1a6857c5f83dc27019c7600e1ffaff8",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/9d1dcfdaf1a6857c5f83dc27019c7600e1ffaff8"
+    },
+    {
+      "path": "locales/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2edc1c6028f715758eab6ac230b0103ee14efd44",
+      "size": 25343,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/2edc1c6028f715758eab6ac230b0103ee14efd44"
+    },
+    {
+      "path": "memory",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "585aea7b1aff011f51521aefa716e890382426b5",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/585aea7b1aff011f51521aefa716e890382426b5"
+    },
+    {
+      "path": "memory/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "memory/config_manager.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fae8bb480c1fe6a223ef52f278ae43e6a7ff896b",
+      "size": 1296,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/fae8bb480c1fe6a223ef52f278ae43e6a7ff896b"
+    },
+    {
+      "path": "memory/memory_manager.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ffbf52098a614b64aaf162b1affb21f200a4fd9",
+      "size": 11399,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/0ffbf52098a614b64aaf162b1affb21f200a4fd9"
+    },
+    {
+      "path": "models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9d1dcfdaf1a6857c5f83dc27019c7600e1ffaff8",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/9d1dcfdaf1a6857c5f83dc27019c7600e1ffaff8"
+    },
+    {
+      "path": "models/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "providers",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ffd41e0c5910b0bddf04059250132eb3b36fcc53",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/ffd41e0c5910b0bddf04059250132eb3b36fcc53"
+    },
+    {
+      "path": "providers/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "providers/openrouter",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7285facac1c100893112484e76612e2834b26937",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/7285facac1c100893112484e76612e2834b26937"
+    },
+    {
+      "path": "providers/openrouter/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abef91654a289d5f2ce4f492507aade5df9e84ab",
+      "size": 226,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/abef91654a289d5f2ce4f492507aade5df9e84ab"
+    },
+    {
+      "path": "providers/openrouter/authentication.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e4f41bfcb8dcd29176233af2ffdedde736a24d8",
+      "size": 1161,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/2e4f41bfcb8dcd29176233af2ffdedde736a24d8"
+    },
+    {
+      "path": "providers/openrouter/chat.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9b510b0575f4328855f1f6e1ed06fdf1e3613d3",
+      "size": 4609,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/d9b510b0575f4328855f1f6e1ed06fdf1e3613d3"
+    },
+    {
+      "path": "providers/openrouter/client.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5a1380f7bfbea4a933d7b3b87d3879ab4279c4a",
+      "size": 3804,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/c5a1380f7bfbea4a933d7b3b87d3879ab4279c4a"
+    },
+    {
+      "path": "providers/openrouter/config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b9939fbc318277f184ef15470be5850e58b9df6",
+      "size": 489,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/1b9939fbc318277f184ef15470be5850e58b9df6"
+    },
+    {
+      "path": "providers/openrouter/model.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ecd349d224e0a84f57779fecda25c6e86b3d1d6",
+      "size": 1403,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/5ecd349d224e0a84f57779fecda25c6e86b3d1d6"
+    },
+    {
+      "path": "providers/openrouter/rate_limit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a817631a2bdcea28b8c9a1063fdc033abd966946",
+      "size": 1138,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/a817631a2bdcea28b8c9a1063fdc033abd966946"
+    },
+    {
+      "path": "providers/openrouter/tests.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d10b593283eaac9a74d8fc400ade7dda998f64c2",
+      "size": 2467,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/d10b593283eaac9a74d8fc400ade7dda998f64c2"
+    },
+    {
+      "path": "providers/openrouter/transport.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9b510b0575f4328855f1f6e1ed06fdf1e3613d3",
+      "size": 4609,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/d9b510b0575f4328855f1f6e1ed06fdf1e3613d3"
+    },
+    {
+      "path": "providers/openrouter/vision.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80a915dea0562911e26c850b4a1c801a99be92bf",
+      "size": 2640,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/80a915dea0562911e26c850b4a1c801a99be92bf"
+    },
+    {
+      "path": "setup.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a5024ed9b5443a2410a0a42754ae93eb2141fc9",
+      "size": 430,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/8a5024ed9b5443a2410a0a42754ae93eb2141fc9"
+    },
+    {
+      "path": "tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9d1dcfdaf1a6857c5f83dc27019c7600e1ffaff8",
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/9d1dcfdaf1a6857c5f83dc27019c7600e1ffaff8"
+    },
+    {
+      "path": "tools/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "ui.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac5d2045f73d5d7be53fec2fe98cd85dcb9cbdef",
+      "size": 53844,
+      "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/blobs/ac5d2045f73d5d7be53fec2fe98cd85dcb9cbdef"
+    }
+  ],
+  "truncated": false
+}

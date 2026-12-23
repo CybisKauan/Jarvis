@@ -1,0 +1,35 @@
+{
+ "goal": "Analyze the GitFetch project on GitHub by user cybiskauan to summarize its functionality and current state.",
+ "language": "Portuguese",
+ "complete": "Um resumo completo do funcionamento, arquitetura e estado atual do repositório GitFetch de cybiskauan no GitHub, incluindo fontes primárias dos arquivos de código e documentação.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "Encontrar o repositório GitFetch de cybiskauan no GitHub",
+   "queries": [
+    "site:github.com/cybiskauan GitFetch",
+    "cybiskauan GitFetch github"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "Ler a documentação (README) e estrutura de arquivos do GitFetch",
+   "queries": [
+    "github.com cybiskauan GitFetch",
+    "github.com cybiskauan GitFetch README"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

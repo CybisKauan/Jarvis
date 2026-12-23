@@ -1,0 +1,20 @@
+## DEVELOPER • LARAVEL • DISCORD BOTS • FRONT-END
+
+## > Sobre mim
+Um desenvolvedor focado em Laravel, bots para Discord e front-end . Gosto de desenvolver aplicações, automatizar tarefas e explorar novas tecnologias.
+- ⚡ Back-end com Laravel e PHP
+- 🤖 Desenvolvimento de bots para Discord
+- 🌐 Desenvolvimento front-end
+- 🐧 Ambiente Linux
+- 🪟 Ambiente Windows
+
+## > Tecnologias
+As linguagens dos repositórios serão atualizadas automaticamente pelo workflow abaixo.
+
+## > Projetos meus
+- 🚧 Projeto 01: em breve.
+- 🚧 Projeto 02: em breve.
+
+## > atividade no github
+
+## > connect

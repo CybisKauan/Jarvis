@@ -2076,6 +2076,9 @@ class JarvisLive:
                                 self._last_out_logged = full_out
                                 self.ui.write_log(f"{self._asst_name}: {full_out}")
                                 self._session_log.append(f"{self._asst_name}: {full_out}")
+                                telegram = getattr(self, "_telegram_bridge", None)
+                                if telegram:
+                                    telegram.send_message(full_out)
                                 if self._dashboard:
                                     asyncio.create_task(self._dashboard.broadcast({
                                         "type": "log", "speaker": "jarvis",
@@ -3081,7 +3084,26 @@ def main():
         ui.wait_for_api_key()
         jarvis = JarvisLive(ui)
         holder["jarvis"] = jarvis
+        telegram_bridge = None
         try:
+            from config import get_config
+            telegram_cfg = (get_config().get("plugin_config", {}) or {}).get("telegram_remote", {})
+            if telegram_cfg.get("enabled"):
+                from actions.telegram_bridge import TelegramBridge
+                token = str(telegram_cfg.get("bot_token", "")).strip()
+                raw_ids = telegram_cfg.get("allowed_user_ids", [])
+                if isinstance(raw_ids, str):
+                    raw_ids = [part.strip() for part in raw_ids.split(",") if part.strip()]
+                allowed_ids = [int(value) for value in raw_ids]
+                if token:
+                    telegram_bridge = TelegramBridge(
+                        token, allowed_ids, jarvis._on_text_command,
+                        logger=lambda msg: ui.write_log(f"SYS: {msg}"),
+                    )
+                    jarvis._telegram_bridge = telegram_bridge
+                    telegram_bridge.start()
+                else:
+                    ui.write_log("SYS: Telegram enabled, but bot_token is missing.")
             asyncio.run(jarvis.run())
         except KeyboardInterrupt:
             print("\n🔴 Shutting down...")
@@ -3092,6 +3114,9 @@ def main():
     # The window is closed: write the session summary, stop the engines, go.
     jarvis = holder.get("jarvis")
     if jarvis is not None:
+        telegram_bridge = getattr(jarvis, "_telegram_bridge", None)
+        if telegram_bridge:
+            telegram_bridge.stop()
         try:
             jarvis.finish()
         except Exception as e:

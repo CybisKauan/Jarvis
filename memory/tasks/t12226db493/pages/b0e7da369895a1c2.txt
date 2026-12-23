@@ -1,0 +1,31 @@
+## Branch selector
+
+## User selector
+
+## Datepicker
+
+## Commit history
+- Commits on Dec 21, 2026 LICENSE CybisKauan committed 606f151 View commit details Copy full SHA for 606f151 Browse repository at this point readme CybisKauan committed 180e25f View commit details Copy full SHA for 180e25f Browse repository at this point docs: add project engineering documentation CybisKauan committed 344df5b View commit details Copy full SHA for 344df5b Browse repository at this point chore: add Python gitignore CybisKauan committed 619e726 View commit details Copy full SHA for 619e726 Browse repository at this point feat: establish GitFetch v1.0.0 foundation CybisKauan committed 2dfc741 View commit details Copy full SHA for 2dfc741 Browse repository at this point feat: establish GitFetch v1.0.0 foundation CybisKauan committed 9a003cf View commit details Copy full SHA for 9a003cf Browse repository at this point feat(core): implement initial Git repository collector CybisKauan committed f13a04a View commit details Copy full SHA for f13a04a Browse repository at this point
+
+## Commits on Dec 21, 2026
+- LICENSE CybisKauan committed 606f151 View commit details Copy full SHA for 606f151 Browse repository at this point
+
+## LICENSE
+- readme CybisKauan committed 180e25f View commit details Copy full SHA for 180e25f Browse repository at this point
+
+## readme
+- docs: add project engineering documentation CybisKauan committed 344df5b View commit details Copy full SHA for 344df5b Browse repository at this point
+
+## docs: add project engineering documentation
+- chore: add Python gitignore CybisKauan committed 619e726 View commit details Copy full SHA for 619e726 Browse repository at this point
+
+## chore: add Python gitignore
+- feat: establish GitFetch v1.0.0 foundation CybisKauan committed 2dfc741 View commit details Copy full SHA for 2dfc741 Browse repository at this point
+
+## feat: establish GitFetch v1.0.0 foundation
+- feat: establish GitFetch v1.0.0 foundation CybisKauan committed 9a003cf View commit details Copy full SHA for 9a003cf Browse repository at this point
+
+## feat: establish GitFetch v1.0.0 foundation
+- feat(core): implement initial Git repository collector CybisKauan committed f13a04a View commit details Copy full SHA for f13a04a Browse repository at this point
+
+## feat(core): implement initial Git repository collector

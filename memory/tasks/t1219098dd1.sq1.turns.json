@@ -1,0 +1,178 @@
+[
+ {
+  "role": "user",
+  "text": "[RESEARCH GOAL] Analyze the purpose, architecture, codebase, and functionality of the CybisKauan/Electron-tree GitHub repository.\n[THE PLAN]\n  1. What is the primary purpose, README overview, and context of CybisKauan/Electron-tree?\n  2. What are the project structure, configuration files, and package dependencies in Electron-tree?\n  3. How is the Electron backend (main process / IPC / file system access) implemented?\n  4. How is the frontend/renderer process (tree view, UI components, state management) structured and implemented?\n\n[NOW: QUESTION 1] What is the primary purpose, README overview, and context of CybisKauan/Electron-tree?\nSuggested searches: site:github.com/CybisKauan/Electron-tree; github CybisKauan Electron-tree README\nTime for this question: about 5.6 minutes, 30 rounds."
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_11141805598839880444",
+    "name": "search_web",
+    "args": {
+     "query": "site:github.com/CybisKauan/Electron-tree"
+    },
+    "sig": "EokDCoYDAVjVB3uRkedcREu4FWMjT2VFPclcGB2vl2bpoeeY3JgDFnbSiJQVzymWuuZ7y/TWoGS+F/V4USJgWcSuLRZvENqw9Q4h+pff/XBIrh4bLRF3w/QGz8718IVPBCXeXf1lWS204t7OAQ30o+bLxHsH/VwZRspy8gkzj3cizg4ps9uokPSs/59zhnm917vMzXT0pVpkP0DFeyckJrMj3YEIF1Ojg97zHtO26/ZxkF3MxcSmoVFBZEe9hI2JoNIKVthDKlNnigbW1sMnjvtg1kU5DIr5I1/R3ZU1w+66r0GMOi/jEXDv/dDsoh/j+P6xnwaak/J/Ipdp3DFqel/5YB3PSIZT+ErDDiRWK8b8hfWKjoMN3q/fmV+zCSQT3ZfbOmnyTkQOEu1jRQx8PhTAYSVUF70v03N2FihItzNB2p9NxvCYVfK2z/8my8f3HJSIvKh82rZZbRZ7nB0t+dV8AubIYyP8QkSoMz7GGnH8advvUifjmDpEDkPdDCh2ZwjGedqRhj7ACKGT"
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_11141805598839880444",
+    "name": "search_web",
+    "result": "status=failed action=search_web query=site:github.com/CybisKauan/Electron-tree reason=\"no results — try other words or another language\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_11359222019390441093",
+    "name": "search_web",
+    "args": {
+     "query": "CybisKauan Electron-tree"
+    },
+    "sig": "EoACCv0BAVjVB3s3lX9L/CW3pu5PiLet09loJ84TTUcc07dwcTveFtcvDvhD1cEkOHIDfBwozyYkF8LQBq7C+VC16jN/NG5MU+3f0aEbTF96GZiRJ4nPVl5SeTI20QvfrLWVmhwknJD7xFlHD95UgtfCK+YBXgw4wTnRYD5JMbtQyJErKLTh7hvxjo+CpHEdN4bhPRCtdi1mjP0IDybZc/s/ZEQsiw4rZfhfluT+RveL4DmXHkHl/RGjuebhDQvI7lPlEdU1LfJ+5pUzc6R4A67L0mfvOu6MsPEvbdJ712n3yNf6fjyg4Y1Kf8gXiqNoNXDZhs+l1ZxkiUB6uIKStb3Gsw=="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_11359222019390441093",
+    "name": "search_web",
+    "result": "status=failed action=search_web query=\"CybisKauan Electron-tree\" reason=\"no results — try other words or another language\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_3948770697199828423",
+    "name": "search_web",
+    "args": {
+     "query": "CybisKauan github"
+    },
+    "sig": "EtwBCtkBAVjVB3tzh7fss50ogoeQ/J2cRJHp1kbjOG97MmEaQ9y33hNPS0kHGYTQmSalDwQvJfDrDsna2XOYSaPkahVQ3TPr01TH3+hRDC/PPGGcse6HsBuWmGgcKfwuJ3l/vIJY5Tb2JyoncAhOrtAaHZ+s7GNrKJQ0Zl2JAtjm4ckumdGeTZ7o3mhTjsQhMIzhNGXYt6fWyXGUS9gX7ewwMQXNeqxcfH5gwZodPjrsIUA2IdJDVKwx24dNOFLyrq7NPirfrx3HQ3JVc4DSQEeacBv0PUzqu++/iMj1+A=="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_3948770697199828423",
+    "name": "search_web",
+    "result": "status=failed action=search_web query=\"CybisKauan github\" reason=\"no results — try other words or another language\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_11751891122253715435",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://github.com/CybisKauan/Electron-tree"
+    },
+    "sig": "EoMCCoACAVjVB3vl77fybwSS1ud7wKH12hn73P7XVK+KbYZRNly8wG4a/lzyLP029sM+525vJz77J0Kv/xsS4KGk7h5M334Fc1y6DUqPNLsWk5WqGxq3XvOcz+3roQsdiWaL2qtVBkEJvcv5EoJ40ApT5tjKqkADYFht1kJeH8reqq7x86AOuMlcmWY+7gVN8L5JXlJkCkBQXeKZhRFqE9THMgcyv5n2STppP8ds8T7rLIXZ8iHZFCwvIgQe3dDDDvwnbCG9Kn2JYd7Ip9nPCvJXvJlDYgorpWfExrIdBpfmL4NeqaFiLr/LkUnzyIL3lkhs5cPz+mOnNarDZi+HdxI5VhN1wg=="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_11751891122253715435",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://github.com/CybisKauan/Electron-tree\nTITLE: GitHub - CybisKauan/Electron-tree · GitHub\n\n## ELECTRON-TREE\n\n## A modular intelligent assistant inspired by the Proton-One concept.\nIntelligence in operation.\n\n## Overview\nElectron-tree is a modular artificial intelligence assistant designed to connect natural-language interaction with local computer operations.\nInspired by the operational philosophy of Proton-One and advanced fictional AI systems, the project aims to provide a structured foundation for intelligent assistants: a central reasoning interface, a set of independent capabilities, a memory layer, and a user interface.\nElectron-tree is not intended to be a collection of unrelated commands. Its architecture is organized around a central runtime that interprets requests, selects available tools, executes operations, and returns results to the operator.\nThe project is also designed to serve as a reusable foundation for future systems in the same family. New assistants can inherit its core architecture while receiving their own identity, configuration, tools, and interface.\nDesign principle: the intelligence belongs in the core; capabilities belong in independent modules.\nDesign principle: the intelligence belongs in the core; capabilities belong in independent modules.\n\n## Project goals\n- Provide a persistent, voice-enabled assistant experience.\n- Connect natural-language requests to real computer operations.\n- Keep system capabilities separated into reusable modules.\n- Maintain contextual information through a memory layer.\n- Support visual analysis through a dedicated vision module.\n- Make it possible to expand the system without rewriting its central runtime.\n- Establish a foundation for future machine-learning and neural-network research.\n\n## Core concepts\nComponent\nResponsibility\nCore\nIdentity, instructions, configuration, and central behavior\nRuntime\nSession management, audio flow, and tool orchestration\nActions\nIndependent capabilities that interact with the operating system\nMemory\nContext extraction, persistence, and retrieval\nVision\nScreen or camera input analysis\nGUI\nOperator interface and system status\n\n## Architecture\nElectron-tree follows a modular architecture. The main runtime coordinates the components but does not need to contain the implementation of every capability.\nElectron-tree/\n│\n├── actions/\n│   ├── files/\n│   │   └── file_controller.py\n│   │\n│   ├── system/\n│   │   ├── open_app.py\n│   │   ├── computer_settings.py\n│   │   ├── computer_control.py\n│   │   └── desktop.py\n│   │\n│   ├── vision/\n│   │   └── screen_processor.py\n│   │\n│   └── web/\n│       └── browser_control.py\n│\n├── config/\n│   └── api_keys.json\n│\n├── core/\n│   └── prompt.txt\n│\n├── gui/\n│   └── ...\n│\n├── memory/\n│   ├── memory_manager.py\n│   └── ...\n│\n├── models/\n│   └── ...\n│\n├── providers/\n│   └── ...\n│\n├── tools/\n│   └── ...\n│\n├── ui.py\n├── main.py\n├── face.png\n└── README.md\nThe tree above represents the intended organization. Some directories may still be under construction or may differ between development branches.\n\n## 1. Core\nThe core/ directory contains the assistant's identity and behavioral instructions.\n- prompt.txt defines the assistant's role, communication style, operating principles, and limitations.\n- Runtime configuration determines which model and capabilities are available.\n- The core should remain independent from the implementation details of individual actions.\nThe system prompt is not a substitute for application security. Actual permissions and safeguards must be enforced by the Python modules that execute operations.\n\n## 2. Runtime and orchestration\nmain.py currently acts as the application entry point and runtime coordinator.\nIts responsibilities include:\n- Loading the API configuration and system prompt.\n- Creating the model client and live session.\n- Managing microphone input and audio output.\n- Maintaining asynchronous communication queues.\n- Receiving model responses and tool calls.\n- Dispatching calls to the corresponding action modules.\n- Returning execution results to the model.\n- Handling connection failures and reconnection attempts.\n- Updating the graphical interface with the current state.\nThe runtime is intended to coordinate components, not absorb their internal logic. As the project evolves, responsibilities can be extracted into dedicated runtime modules.\n\n## 3. Actions\nThe actions/ directory contains the assistant's operational capabilities.\nEach action should have a narrow responsibility, a predictable interface, and its own error handling.\nModule\nPurpose\nopen_app.py\nLaunch applications\ncomputer_settings.py\nChange supported computer settings and window behavior\ncomputer_control.py\nPerform direct mouse and keyboard operations\ndesktop.py\nManage desktop-related operations\nfile_controller.py\nWork with files and directories\nbrowser_control.py\nInteract with a supported browser\nscreen_processor.py\nCapture and analyze screen or camera input\nActions are exposed to the model through tool declarations. The model can request a tool, but the Python runtime is responsible for validating and executing that request.\n\n## 4. Memory system\nThe memory/ directory is responsible for maintaining useful context between interactions.\nThe current memory flow includes:\n- Receiving the user's message and the assistant's response.\n- Evaluating whether the interaction contains information worth retaining.\n- Extracting candidate information through the configured AI provider.\n- Updating the local memory store.\n- Formatting stored information for later use in the system prompt.\nMemory is intended to preserve relevant context, not to archive every conversation indiscriminately.\n\n## 5. Vision\nThe vision module is separated from ordinary computer control.\nIts purpose is to provide visual context when the operator asks the assistant to inspect the screen or use a supported camera input.\nThe current tool interface supports a visual request with an input mode and a natural-language instruction. The vision implementation is responsible for obtaining the image, processing it, and returning an interpretation.\nThe assistant must not claim to see the screen when no visual input has actually been captured and processed.\n\n## 6. GUI\nThe graphical interface provides the operator with a visible control surface.\nIts responsibilities include presenting the assistant's state, showing interaction logs, and exposing basic controls such as muting.\nThe interface is separate from the reasoning provider. This makes it possible to evolve the visual identity without rewriting the model integration.\n\n## Neural-network research direction\nNeural networks are an important research direction for Electron-tree. The long-term objective is to understand how specialized models could complement the general-purpose language model and improve selected capabilities.\nThis section describes the planned research architecture. It does not claim that Electron-tree currently trains or runs its own neural networks.\n\n## Proposed model architecture\nA future version may use a collection of specialized neural components instead of relying on one model for every type of task.\nflowchart TD\n    A[Operator input] --> B[Input processing]\n    B --> C[Central orchestration]\n    C --> D[Language model]\n    C --> E[Memory retrieval]\n    C --> F[Tool selection]\n    C --> G[Optional specialized models]\n    G --> H[Vision model]\n    G --> I[Intent classifier]\n    G --> J[Audio processing]\n    D --> K[Response and action plan]\n    E --> K\n    F --> L[Action modules]\n    H --> K\n    I --> F\n    J --> D\n    L --> M[Execution result]\n    M --> C\n    K --> N[Operator response]\n\n## Potential specialized networks\nResearch component\nPossible purpose\nStatus\nIntent classifier\nClassify requests before tool selection\nPlanned\nVision model\nExtract useful information from visual input\nResearch direction; current vision depends on its configured provider\nSpeech processing\nImprove audio input and output workflows\nCurrent audio interaction uses the live model integration\nMemory ranking model\nRank relevant memories by context\nPlanned\nAnomaly detection\nIdentify unusual system behavior\nFuture research\nTask routing model\nSelect the most appropriate subsystem\nPlanned\nThese components should be introduced only when they solve a measurable problem. A specialized model is not automatically better than a reliable existing provider.\n\n## Training and evaluation pipeline\nThe proposed training workflow is divided into controlled stages:\n- Data collection — assemble task examples that are relevant to a specific capability.\n- Data cleaning — remove duplicates, malformed samples, and sensitive information that should not be included.\n- Annotation — assign labels or expected outputs to examples.\n- Dataset separation — create training, validation, and test partitions.\n- Baseline evaluation — measure the existing implementation before training.\n- Model training or fine-tuning — experiment with an appropriate architecture and dataset.\n- Validation — compare results against the baseline and check for overfitting.\n- Integration — expose the model through a provider or dedicated module.\n- Monitoring — track latency, resource consumption, errors, and quality after integration.\n\n## Training metrics\nPotential evaluation metrics depend on the model's task:\n- Accuracy: proportion of correct classifications.\n- Precision: proportion of positive predictions that are correct.\n- Recall: proportion of relevant examples successfully identified.\n- F1-score: balance between precision and recall.\n- Loss: optimization objective measured during training.\n- Latency: time required to produce an output.\n- Resource usage: memory and compute requirements.\nFor generative systems, evaluation should also include task completion, factual consistency, tool-selection quality, and human review. A low training loss alone does not demonstrate that an assistant is useful or reliable.\n\n## Model lifecycle\nA future model-management layer may organize artifacts by capability and version:\nmodels/\n├── intent/\n│   ├── dataset/\n│   ├── checkpoints/\n│   └── evaluations/\n│\n├── vision/\n│   ├── experiments/\n│   └── checkpoints/\n│\n├── memory/\n│   └── ranking/\n│\n└── registry/\n    └── model_versions.json\nThis is a proposed layout, not a claim that these trained models or datasets are already included.\n\n## Hardware strategy\nTraining large neural networks locally can require substantial GPU memory and processing power. Electron-tree should therefore support a pragmatic approach:\n- Use hosted APIs for demanding general-purpose inference.\n- Prefer compact local models for narrowly defined tasks when practical.\n- Use cloud notebooks or remote compute for training experiments.\n- Quantize or optimize models when local inference is required.\n- Measure performance on the target machine before making a model part of the default runtime.\nThe objective is not to run the largest possible model. It is to select the smallest reliable component that solves the intended task.\n\n## Current capabilities\nThe current implementation is built around a live Gemini model session and a set of Python action modules.\nCapability\nCurrent implementation\nLive AI session\nGemini Live integration\nVoice input\nMicrophone stream through sounddevice\nVoice output\nAudio stream returned by the live model\nTool calling\nFunction declarations and runtime dispatch\nApplication launch\nopen_app\nComputer settings\ncomputer_settings\nMouse and keyboard\ncomputer_control\nDesktop operations\ndesktop_control\nFile operations\nfile_controller\nBrowser operations\nbrowser_control\nVisual input\nscreen_process\nContext memory\nmemory_manager\nGUI\nLocal Electron-tree interface\nCapabilities depend on the modules, operating-system permissions, provider availability, and configuration present in the current installation.\n\n## Technology stack\n- Python — application runtime and module implementation.\n- Google Gen AI SDK — model communication.\n- Gemini Live — real-time multimodal interaction.\n- SoundDevice — microphone capture and audio playback.\n- Asyncio — asynchronous session and task orchestration.\n- Threading — coordination between the interface and runtime.\n- Tkinter-based interface — local graphical interaction, through the project's UI module.\nThe exact dependency versions should be pinned in a project dependency file as the implementation stabilizes.\n\n## Installation\n\n## Requirements\n- Windows or another operating system supported by the action modules.\n- Python version compatible with the installed dependencies.\n- A working microphone and audio output device for voice interaction.\n- Internet access for the hosted AI provider.\n- A Gemini API key.\n\n## 1. Clone the repository\ngit clone < REPOSITORY_URL > cd Electron-tree\nReplace <REPOSITORY_URL> with the repository address.\n\n## 2. Create a virtual environment\nWindows:\npython - m venv .venv\n.venv\\Scripts\\activate\nLinux:\npython3 -m venv .venv source .venv/bin/activate\n\n## 3. Install dependencies\nInstall the packages used by the project:\npip install google-genai sounddevice\nAdditional dependencies may be required by the GUI and individual action modules. Install those according to the imports in the modules included in your checkout.\n\n## 4. Configure the API key\nCreate config/api_keys.json :\n{ \"gemini_api_key\" : \" YOUR_GEMINI_API_KEY \" }\nDo not commit this file or publish API keys.\n\n## 5. Configure the system prompt\nEdit:\ncore/prompt.txt\nThis file defines Electron-tree's identity, communication style, operating rules, and tool-use behavior.\n\n## 6. Run\npython main.py\n\n## Configuration\nThe current runtime reads its main configuration from:\nPath / setting\nPurpose\nconfig/api_keys.json\nProvider credentials\ncore/prompt.txt\nSystem instructions\nLIVE_MODEL in main.py\nLive model identifier\nAudio constants in main.py\nSample rates, channels, and chunk size\nface.png\nInterface image used at startup\nKeep secrets outside source control. For a public repository, provide an example configuration file with placeholder values rather than real credentials.\n\n## Development principles\n\n## Modularity\nA module should have one clear responsibility. New capabilities should be added under the appropriate directory rather than expanding main.py indefinitely.\n\n## Explicit tool contracts\nEvery model-callable action should have:\n- A unique tool name.\n- A concise description.\n- A defined parameter schema.\n- Input validation.\n- Predictable return values.\n- Error handling.\n\n## Separation of concerns\nThe model decides what it wants to do; the runtime dispatches the request; the action performs the operation; and the result is returned to the model.\n\n## Honest system state\nElectron-tree must distinguish between:\n- An action requested.\n- An action currently running.\n- An action completed successfully.\n- An action that failed.\nThe assistant should never report success merely because a tool was called.\n\n## Extensibility\nFuture providers, models, memory strategies, and action modules should be integrated through defined interfaces rather than hard-coded dependencies wherever possible.\n\n## Security considerations\nE\n\n[page truncated at 15000 of 17378 characters]\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_3094831496537170148",
+    "name": "record_finding",
+    "args": {
+     "quote": "Electron-tree is a modular artificial intelligence assistant designed to connect natural-language interaction with local computer operations.\nInspired by the operational philosophy of Proton-One and advanced fictional AI systems, the project aims to provide a structured foundation for intelligent assistants: a central reasoning interface, a set of independent capabilities, a memory layer, and a user interface.",
+     "source_url": "https://github.com/CybisKauan/Electron-tree",
+     "source_title": "GitHub - CybisKauan/Electron-tree",
+     "stance": "supports",
+     "claim": "Electron-tree is a modular artificial intelligence assistant designed to connect natural-language interaction with local computer operations, inspired by the Proton-One concept."
+    },
+    "sig": "EqQBCqEBAVjVB3uJHv68BSebrofsFIsK6V70BPmVpfbzVQKjiGwNZ1aPYY9AjY+YnOqa/0/MvP0noIMvGfdYUpYEpLGwHVcUycoL9m93i9K6LkfTkHSl9sEfVPdGRgihBz0GpUohjBZinJFQhCt4rkP31aXVpyJZClQt58+35GMbb40SXVbS3gfXOWMTbx1dXzAu78E971f8avRz/tskpftM2qfndsE="
+   },
+   {
+    "id": "call_3094831496537170801",
+    "name": "record_finding",
+    "args": {
+     "stance": "supports",
+     "source_url": "https://github.com/CybisKauan/Electron-tree",
+     "quote": "Electron-tree is not intended to be a collection of unrelated commands. Its architecture is organized around a central runtime that interprets requests, selects available tools, executes operations, and returns results to the operator.\nDesign principle: the intelligence belongs in the core; capabilities belong in independent modules.",
+     "claim": "The architecture of Electron-tree is organized around a central runtime that interprets requests, selects available tools, executes operations, and returns results, with core capabilities separated into independent modules.",
+     "source_title": "GitHub - CybisKauan/Electron-tree"
+    },
+    "sig": ""
+   },
+   {
+    "id": "call_3094831496537171454",
+    "name": "record_finding",
+    "args": {
+     "quote": "The current implementation is built around a live Gemini model session and a set of Python action modules.\n...\nTechnology stack\n- Python — application runtime and module implementation.\n- Google Gen AI SDK — model communication.\n- Gemini Live — real-time multimodal interaction.\n- SoundDevice — microphone capture and audio playback.\n- Asyncio — asynchronous session and task orchestration.\n- Threading — coordination between the interface and runtime.\n- Tkinter-based interface — local graphical interaction, through the project's UI module.",
+     "source_url": "https://github.com/CybisKauan/Electron-tree",
+     "source_title": "GitHub - CybisKauan/Electron-tree",
+     "claim": "The current implementation of Electron-tree is built around a live Gemini model session and a set of Python action modules, utilizing the Google Gen AI SDK, Gemini Live, SoundDevice, Asyncio, Threading, and a Tkinter-based interface.",
+     "stance": "supports"
+    },
+    "sig": ""
+   },
+   {
+    "id": "call_3094831496537172107",
+    "name": "subquestion_done",
+    "args": {
+     "confidence": "high",
+     "summary": "Electron-tree is a modular AI assistant inspired by Proton-One that bridges natural language interaction with local computer operations. It uses a Python-based core, Gemini Live SDK, and modular actions for system control, file management, and vision tasks."
+    },
+    "sig": ""
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_3094831496537170148",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=1 quote_check=exact"
+   },
+   {
+    "id": "call_3094831496537170801",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=1 quote_check=partial"
+   },
+   {
+    "id": "call_3094831496537171454",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=1 quote_check=partial"
+   },
+   {
+    "id": "call_3094831496537172107",
+    "name": "subquestion_done",
+    "result": "status=done action=subquestion_done question=1"
+   }
+  ]
+ }
+]

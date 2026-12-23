@@ -1,0 +1,129 @@
+A recruiter does not need to understand every line of your code. They need to see what kind of engineer you are, what you have built, and how to contact you without guessing. This guide turns your GitHub profile into that evidence.
+â Key takeaways
+- Use your profile README to state the kind of engineer you are and the work you want next.
+- Pin a small set of projects that prove depth, outcomes, documentation, and current focusânot just activity.
+- Rewrite each pinned repository around the problem, your ownership, constraints, results, and trade-offs.
+- State working preferences and a controlled contact path so the right recruiters can reach you with relevant context.
+- Run a 90-second audit: positioning, relevant proof, credible outcomes, and a clear next step.
+
+## The recruiter test: can someone understand your work in 90 seconds?
+A recruiter does not need to become an expert in your stack before deciding whether to contact you. They need enough evidence to answer three questions quickly:
+- What kind of engineer are you?
+- What have you actually built or operated?
+- Is it worth spending a message on you?
+Your GitHub profile can answer all three. It can also make them impossible to answer: a wall of contribution squares, twenty abandoned tutorial repositories, and no explanation of what you want next.
+This is not a guide to making your GitHub look busy. It is a guide to making it legible to a technical recruiter or hiring manager who has five minutes, not five hours.
+A recruiter-ready GitHub profile is not a portfolio of everything you have touched. It is a short argument for the kind of problems you can solve.
+A recruiter-ready GitHub profile is not a portfolio of everything you have touched. It is a short argument for the kind of problems you can solve.
+
+## What the profile itself should say
+GitHub lets you add a profile README, pin repositories, and control how much public activity is visible. Those are not decoration: they are the first layer of context around your code. GitHubâs own documentation describes the profile as a way for people to understand who you are and the work you do, and specifically points to a profile README and pinned items as customization tools.
+Start with a one-line positioning statement. Use the words a real person would use when looking for your kind of engineer:
+Staff backend engineer building reliable distributed systems in Go and Rust. Interested in platform, data infrastructure, and small teams with hard operational problems.
+Staff backend engineer building reliable distributed systems in Go and Rust. Interested in platform, data infrastructure, and small teams with hard operational problems.
+That line does more work than âpassionate software engineerâ because it gives a recruiter a role, a level, a technical neighbourhood, and a direction.
+Then add four short facts:
+- Location and working model: Madrid Â· remote in European time zones
+- Strengths: distributed systems, observability, incident response
+- Current focus: what you want to build next, not every technology you learned
+- Contact path: a portfolio, email, or public developer profile where a serious message can reach you
+Do not turn the README into an autobiography. A recruiter needs a map, not your complete career history.
+
+## Pin proof, not popularity
+GitHub allows you to pin repositories and gists so visitors can see selected work quickly. Use the pins as an evidence set, not a popularity contest.
+A strong six-item set usually contains:
+- One representative production project â the system, service, or product that best matches the work you want.
+- One project showing depth â a difficult trade-off, performance problem, migration, or reliability concern.
+- One project with excellent documentation â something a stranger can run or understand without asking you questions.
+- One open-source contribution or maintained library â if it reflects your real interests.
+- One recent project â proof that the profile is current.
+- One optional experiment â only if it says something useful about your range.
+Three excellent pins beat twenty random repositories. If you have fewer than six strong examples, pin fewer. Empty slots are less damaging than filler.
+
+## Rewrite the README of each pinned repository
+A repository name is not evidence by itself. A hiring reader should understand the project from the first screen of its README.
+Put this information near the top:
+
+## 1. The problem
+Say what the project is for in one sentence. âA CLI for synchronising local notesâ is clearer than âNoteSync â a modern developer tool.â
+
+## 2. Your role and the constraints
+If it was a team or work project, state what you owned. Include the constraint that made the work difficult: latency, cost, migration safety, availability, data volume, or developer experience.
+
+## 3. A concrete result
+Prefer a measured result when you have one:
+- reduced p95 latency from 420 ms to 110 ms
+- migrated 40 million records without downtime
+- cut deploy rollback time from 30 minutes to 5
+If you cannot share numbers, explain the observable outcome instead. Never invent a metric to make a project sound senior.
+
+## 4. A short architecture sketch
+A small diagram or a paragraph about the main components helps a technical reader assess your decisions. Mention the important boundary: where data enters, where state lives, and what happens when a dependency fails.
+
+## 5. A reproducible path
+Show how to run the project, test it, and inspect a useful result. A repository that can be evaluated is stronger than one that merely claims to be production-ready.
+
+## 6. The trade-offs
+Add a section called âWhat I would change nextâ or âTrade-offs.â Explain what you deliberately did not build and why. Mature engineering is visible in constraints and decisions, not just in a list of tools.
+A good README does not hide the unfinished parts. It gives them boundaries.
+
+## Make the activity grid less important
+Contribution graphs are easy to scan and easy to misread. A green square proves activity, not impact. Do not optimise your profile for commit frequency, meaningless maintenance commits, or a burst of copied tutorials before an interview.
+Instead, make the durable signals obvious:
+- repositories with a clear purpose
+- commits that tell a coherent story
+- issues or pull requests that show collaboration
+- documentation that lets another engineer reproduce your work
+- recent maintenance on the projects you still stand behind
+Private work will not always appear publicly, and many valuable engineering contributions cannot be open-sourced. You do not need to expose employer code. You do need to explain the kind of problems you have solved, using public examples where possible.
+
+## Add the missing recruiter context
+A technically impressive profile can still generate the wrong outreach if it omits basic constraints. Put these on your profile or linked page:
+- roles you are open to: permanent, contract, advisory, or not currently looking
+- preferred geography and time zones
+- remote, hybrid, or relocation limits
+- languages you work in professionally
+- seniority and scope you want
+- whether you prefer product, platform, infrastructure, or consulting work
+- a realistic compensation range, if you are comfortable sharing it
+This is not about exposing private information. It is about preventing a good recruiter from guessing.
+If you want inbound contact without reopening a noisy inbox, use a dedicated public profile or contact route. The important property is control: your public work should help people find you, while your contact channel should let you decide which interruptions deserve attention.
+
+## The 90-second audit
+Open your GitHub profile in a private browser window and run this test:
+At 15 seconds: Can a stranger tell what kind of engineer you are?
+At 45 seconds: Can they identify two projects relevant to that positioning?
+At 75 seconds: Can they understand what you owned and why it mattered?
+At 90 seconds: Do they know whether and how to contact you?
+If any answer is âno,â do not add another badge. Remove ambiguity instead.
+Here is the fastest repair sequence:
+- Write the one-line positioning statement.
+- Unpin anything you would not want to discuss in an interview.
+- Rewrite the first paragraph of your best two repository READMEs.
+- Add one result and one trade-off to each.
+- State your working preferences and contact path.
+- Ask another engineer to read the profile once and tell you what role they think you want.
+That last step catches the most expensive problem: a profile that is technically accurate but commercially unclear.
+
+## What not to do
+Avoid the common profile makeover that creates more noise than signal:
+- a list of forty technologies with no evidence
+- animated badges and statistics that replace project explanations
+- claiming â10xâ results without a baseline or source
+- pinning tutorial forks as if they were original work
+- copying a profile README template without adapting it to your goals
+- presenting an old stack as your current focus
+- hiding every failed experiment instead of showing what you learned
+A recruiter is not looking for a perfect internet persona. They are looking for enough credible signal to start a relevant conversation.
+
+## Your profile is a filter, not a rÃ©sumÃ© mirror
+The best GitHub profile does not maximise the number of messages you receive. It increases the chance that the next message is about work you might actually accept.
+Make your positioning narrow enough to be useful, your repositories concrete enough to verify, and your contact path controlled enough that you can reply thoughtfully. That combination helps the right people find you without asking you to perform constant availability online.
+If you want to make that last step explicit, create a public developer profile with your GitHub, projects, skills, and working preferences in one place. Link it from your README, then set your contact terms instead of leaving your inbox open to everyone.
+Your code already contains evidence. The job is to put the evidence in an order a busy human can understand.
+
+## Sources
+- GitHub Docs: Customizing your profile
+- GitHub Docs: Managing your profile README
+- GitHub Docs: Pinning items to your profile
+- freeCodeCamp: How to Write a Good README File for Your GitHub Project

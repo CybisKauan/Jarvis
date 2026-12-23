@@ -1,0 +1,30 @@
+{
+ "https://github.com/CybisKauan/GitFetch": {
+  "n": 1,
+  "url": "https://github.com/CybisKauan/GitFetch",
+  "title": "GitHub - CybisKauan/GitFetch: A lightweight command-line tool for Git repository intelligence and system information. · GitHub",
+  "read": true,
+  "page": "dd1333dc0eb5c46c.txt"
+ },
+ "https://github.com/CybisKauan": {
+  "n": 2,
+  "url": "https://github.com/CybisKauan",
+  "title": "CybisKauan · GitHub",
+  "read": true,
+  "page": "4a54df135ea3497b.txt"
+ },
+ "https://github.com/CybisKauan?tab=repositories": {
+  "n": 3,
+  "url": "https://github.com/CybisKauan?tab=repositories",
+  "title": "CybisKauan / Repositories · GitHub",
+  "read": true,
+  "page": "e882bdc81e2bf85e.txt"
+ },
+ "https://github.com/CybisKauan/GitFetch/commits/main": {
+  "n": 4,
+  "url": "https://github.com/CybisKauan/GitFetch/commits/main",
+  "title": "Commits · CybisKauan/GitFetch · GitHub",
+  "read": true,
+  "page": "b0e7da369895a1c2.txt"
+ }
+}

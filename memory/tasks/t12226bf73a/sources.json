@@ -1,0 +1,51 @@
+{
+ "https://github.com/CybisKauan": {
+  "n": 1,
+  "url": "https://github.com/CybisKauan",
+  "title": "CybisKauan · GitHub",
+  "read": true,
+  "page": "4a54df135ea3497b.txt"
+ },
+ "https://github.com/CybisKauan/CybisKauan": {
+  "n": 2,
+  "url": "https://github.com/CybisKauan/CybisKauan",
+  "title": "GitHub - CybisKauan/cybiskauan · GitHub",
+  "read": true,
+  "page": "a8af6b81e9ef638d.txt"
+ },
+ "https://api.github.com/users/CybisKauan/repos": {
+  "n": 3,
+  "url": "https://api.github.com/users/CybisKauan/repos",
+  "title": "GitHub Repositories API for CybisKauan",
+  "read": true,
+  "page": "6f50a32cc1091e4d.txt"
+ },
+ "https://raw.githubusercontent.com/CybisKauan/GitFetch/main/README.md": {
+  "n": 4,
+  "url": "https://raw.githubusercontent.com/CybisKauan/GitFetch/main/README.md",
+  "title": "",
+  "read": true,
+  "page": "880359479fdbf89d.txt"
+ },
+ "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/README.md": {
+  "n": 5,
+  "url": "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/README.md",
+  "title": "",
+  "read": true,
+  "page": "8e3096c0cab456fb.txt"
+ },
+ "https://reachdev.io/blog/make-github-profile-stand-out-to-recruiters": {
+  "n": 6,
+  "url": "https://reachdev.io/blog/make-github-profile-stand-out-to-recruiters",
+  "title": "How to Make Your GitHub Profile Stand Out to Recruiters â reachdev.io",
+  "read": true,
+  "page": "a3d84b25864b1466.txt"
+ },
+ "https://flatironschool.com/blog/github-profile-and-git-practices-for-job-seekers": {
+  "n": 7,
+  "url": "https://flatironschool.com/blog/github-profile-and-git-practices-for-job-seekers",
+  "title": "GitHub Profile and Git Practices for Job Seekers | Flatiron School",
+  "read": true,
+  "page": "188f1c6bcf30a479.txt"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "https://github.com/CybisKauan/Electron-tree": {
+  "n": 1,
+  "url": "https://github.com/CybisKauan/Electron-tree",
+  "title": "GitHub - CybisKauan/Electron-tree · GitHub",
+  "read": true,
+  "page": "4d9599f60706d759.txt"
+ },
+ "https://github.com/CybisKauan/Electron-tree/find/main": {
+  "n": 2,
+  "url": "https://github.com/CybisKauan/Electron-tree/find/main",
+  "title": "File Finder · GitHub",
+  "read": true,
+  "page": "c747abe235ef3090.txt"
+ },
+ "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/main?recursive=1": {
+  "n": 3,
+  "url": "https://api.github.com/repos/CybisKauan/Electron-tree/git/trees/main?recursive=1",
+  "title": "GitHub API - CybisKauan/Electron-tree tree main",
+  "read": true,
+  "page": "eec5c590c84276f8.txt"
+ },
+ "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/README.md": {
+  "n": 4,
+  "url": "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/README.md",
+  "title": "Electron-tree README.md",
+  "read": true,
+  "page": "8e3096c0cab456fb.txt"
+ },
+ "https://api.github.com/repos/CybisKauan/Electron-tree": {
+  "n": 5,
+  "url": "https://api.github.com/repos/CybisKauan/Electron-tree",
+  "title": "",
+  "read": true,
+  "page": "fd9421d99cb83bac.txt"
+ },
+ "https://api.github.com/repos/CybisKauan/Electron-tree/contents": {
+  "n": 6,
+  "url": "https://api.github.com/repos/CybisKauan/Electron-tree/contents",
+  "title": "",
+  "read": true,
+  "page": "78832376844c323d.txt"
+ },
+ "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/setup.py": {
+  "n": 7,
+  "url": "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/setup.py",
+  "title": "Electron-tree setup.py",
+  "read": true,
+  "page": "96aeb47e24a5aad1.txt"
+ },
+ "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/main.py": {
+  "n": 8,
+  "url": "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/main.py",
+  "title": "Electron-tree main.py",
+  "read": true,
+  "page": "ae4aa5ef053ff1ae.txt"
+ },
+ "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/actions/system/computer_control.py": {
+  "n": 9,
+  "url": "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/actions/system/computer_control.py",
+  "title": "",
+  "read": true,
+  "page": "1b884deb54c586ba.txt"
+ },
+ "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/ui.py": {
+  "n": 10,
+  "url": "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/ui.py",
+  "title": "",
+  "read": true,
+  "page": "31785a51a866d998.txt"
+ },
+ "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/providers/openrouter/client.py": {
+  "n": 11,
+  "url": "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/providers/openrouter/client.py",
+  "title": "",
+  "read": true,
+  "page": "bedefcac380e57e7.txt"
+ },
+ "https://www.electronjs.org/docs/latest/tutorial/security": {
+  "n": 12,
+  "url": "https://www.electronjs.org/docs/latest/tutorial/security",
+  "title": "Security | Electron",
+  "read": true,
+  "page": "da4e32e27014db6c.txt"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "goal": "Analyze CybisKauan/Electron-tree on GitHub and provide actionable recommendations to improve code quality, project structure, and README documentation for tech recruiters.",
+ "language": "English",
+ "complete": "A detailed breakdown of the Electron-tree repository, covering current repository contents, project architecture/code quality, README completeness, missing professional engineering practices, and prioritized, actionable recommendations tailored for tech recruiter appeal.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What is the current structure, content, and file list of the CybisKauan/Electron-tree repository?",
+   "queries": [
+    "https://github.com/CybisKauan/Electron-tree",
+    "site:github.com/CybisKauan/Electron-tree"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What is the content and layout of the repository's README file?",
+   "queries": [
+    "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/README.md",
+    "https://raw.githubusercontent.com/CybisKauan/Electron-tree/master/README.md"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "What do the main source code files and package configurations look like?",
+   "queries": [
+    "https://raw.githubusercontent.com/CybisKauan/Electron-tree/main/package.json",
+    "https://raw.githubusercontent.com/CybisKauan/Electron-tree/master/package.json"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 4,
+   "q": "What key engineering standards, code quality aspects, and recruiter-focused improvements are needed?",
+   "queries": [
+    "best practices electron desktop app project structure recruiter portfolio github"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}
